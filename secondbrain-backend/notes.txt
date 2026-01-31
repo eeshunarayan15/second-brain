@@ -1,0 +1,23 @@
+command to node project npm init -y
+command to create typescript
+install typescipt as dev dependency  --->  npm install -d typescipt
+to crete tsconfig.ts ----->    npx tsc --init
+
+install express-->npm i @types/express
+
+
+how to install the jsonwebtoken in Typescript backend
+npm install jsonwebtoken
+npm install --save-dev @types/jsonwebtoken
+
+
+npm install bcrypt
+npm install --save-dev @types/bcrypt
+
+
+
+npm install dotenv
+npm install --save-dev @types/dotenv
+
+npm install --save-dev nodemon
+npm install --save-dev ts-node typescript
